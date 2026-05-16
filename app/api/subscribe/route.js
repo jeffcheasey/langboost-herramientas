@@ -121,7 +121,7 @@ export async function POST(request) {
 
     if (emailError) {
       console.error('Email Error:', emailError)
-      return Response.json({ error: 'Error al enviar el email' }, { status: 500 })
+      console.error('Email error pero lead guardado')
     }
 
     return Response.json({ success: true })
