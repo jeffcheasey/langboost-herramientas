@@ -128,6 +128,6 @@ export async function POST(request) {
 
   } catch (err) {
     console.error('Unexpected error:', err)
-    return Response.json({ error: 'Error interno' }, { status: 500 })
+    console.error('email error pero lead guardado')
   }
 }
