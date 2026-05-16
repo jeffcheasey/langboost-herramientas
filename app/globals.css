@@ -1,0 +1,38 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --navy: #050a24;
+  --navy-mid: #0d1535;
+  --navy-light: #1a2444;
+  --yellow: #f7a00a;
+  --blue: #0a65ff;
+  --white: #ffffff;
+  --muted: #8892b0;
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--navy);
+  color: var(--white);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+input, button {
+  font-family: var(--font-body);
+}
+
+::selection {
+  background: var(--yellow);
+  color: var(--navy);
+}
